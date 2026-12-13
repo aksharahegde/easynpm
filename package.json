@@ -16,7 +16,7 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^10",
-		"@sveltejs/adapter-auto": "^8",
+		"@sveltejs/adapter-auto": "^10",
 		"@sveltejs/kit": "^3",
 		"@sveltejs/vite-plugin-svelte": "^7",
 		"@tailwindcss/typography": "^0.5.20",
@@ -27,7 +27,7 @@
 		"flowbite-svelte-icons": "^3",
 		"globals": "^17",
 		"prettier": "^3.5.3",
-		"prettier-plugin-svelte": "^4",
+		"prettier-plugin-svelte": "~4.1.1",
 		"svelte": "^5",
 		"svelte-check": "^4.7.7",
 		"svelte-eslint-parser": "^1.1.2",
@@ -41,7 +41,7 @@
 	"dependencies": {
 		"@floating-ui/dom": "^1.7.6",
 		"date-fns": "^4",
-		"flowbite": "^4",
+		"flowbite": "^5",
 		"flowbite-svelte": "^1",
 		"svelte-markdown": "^0.4",
 		"tailwind-merge": "^3"
